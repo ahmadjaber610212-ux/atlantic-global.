@@ -52,4 +52,3 @@ Move the visible strings in `assets/app.js` into locale objects for `en`, `pt`, 
 - **Vercel:** Choose the `Other` framework preset, leave the build command empty, and use `outputs` as the output directory.
 - **GitHub Pages:** Publish the contents of `outputs` from a branch using repository Pages settings.
 - **Traditional hosting:** Upload everything inside `outputs` to the web root, commonly `public_html`.
-"# atlantic-global." 
